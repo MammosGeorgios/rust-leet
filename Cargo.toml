@@ -4,6 +4,9 @@ version = "0.1.0"
 authors = ["gmm <gmm@hackthebox.eu>"]
 edition = "2024"
 
+[lints.cargo]
+unused_dependencies = "allow"
+
 [dependencies]
 # Current versions can be found at https://support.leetcode.com/hc/en-us/articles/360011833974-What-are-the-environments-for-the-programming-languages
 itertools = "0.14"
