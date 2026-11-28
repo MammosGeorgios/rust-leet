@@ -15,7 +15,8 @@ impl Solution {
             let lookup = target - *num;
 
             if let Some(&j) = nums_map.get(&lookup) {
-                if j != i { // otherwise we end up using the same number twice
+                if j != i {
+                    // otherwise we end up using the same number twice
                     return vec![i as i32, j as i32];
                 }
             }
