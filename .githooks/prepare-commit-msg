@@ -1,0 +1,9 @@
+   #!/bin/sh
+   set -eu
+
+   git interpret-trailers \
+     --in-place \
+     --if-exists=addIfDifferent \
+     --if-missing=add \
+     --trailer "Co-authored-by: Georgios Mammos <mammosgeorgios@gmail.com>" \
+     "$1"
